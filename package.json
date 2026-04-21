@@ -1,0 +1,12 @@
+{
+  "name": "@wraith/module-cursor",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Mouse & click tracker with heatmap, path overlay, drag detection, and replay",
+  "main": "index.jsx",
+  "dependencies": {
+    "@framework/ui": "workspace:*",
+    "react": "^18.3.1"
+  }
+}
