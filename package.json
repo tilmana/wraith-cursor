@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
+  "license": "MIT",
+  "author": "tilmana",
   "description": "Mouse & click tracker with heatmap, path overlay, drag detection, and replay",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tilmana/wraith",
+    "directory": "modules/wraith-cursor"
+  },
   "main": "index.jsx",
   "dependencies": {
     "@framework/ui": "workspace:*",
