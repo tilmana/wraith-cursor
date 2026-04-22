@@ -8,8 +8,7 @@
   "description": "Mouse & click tracker with heatmap, path overlay, drag detection, and replay",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tilmana/wraith",
-    "directory": "modules/wraith-cursor"
+    "url": "https://github.com/tilmana/wraith-cursor"
   },
   "main": "index.jsx",
   "peerDependencies": {
